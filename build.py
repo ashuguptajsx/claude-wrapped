@@ -23,5 +23,5 @@ if os.path.exists('git_stats.json'):   # part two: your own commits
     p['personality'] = cfg.get('git_personality', ''); s['git'] = p; personal = rd('personal.js')
 personal = rd('activity.js') + personal
 s.update(name=cfg['name'], personality=cfg['personality']); out = rd('template.html')
-for k, v in {'__TITLE__': html.escape(f"{cfg['name']}'s Claude Wrapped {s['year']}"), '__BOWLBY__': b64('fonts/bowlby.woff'), '__CABIN__': b64('fonts/cabin-700.woff2'), '__DATA__': json.dumps(s, ensure_ascii=False).replace('<', '\\u003c'), '__SOUND__': rd('sound.js'), '__APP__': rd('app.js').replace('/*__PERSONAL__*/', personal)}.items(): out = out.replace(k, v)
+for k, v in {'__TITLE__': html.escape(f"{cfg['name']}'s Claude Wrapped {s['year']}"), '__BOWLBY__': b64('fonts/bowlby.woff'), '__CABIN__': b64('fonts/cabin-700.woff2'), '__DATA__': json.dumps(s, ensure_ascii=False).replace('<', '\\u003c'), '__SOUND__': rd('sound.js'), '__APP__': rd('engine.js') + rd('app.js').replace('/*__PERSONAL__*/', personal)}.items(): out = out.replace(k, v)
 open('claude-wrapped.html', 'w', encoding='utf-8').write(out); print('claude-wrapped.html', len(out) // 1024, 'KB')
