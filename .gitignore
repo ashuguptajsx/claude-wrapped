@@ -1,0 +1,6 @@
+stats.json
+git_stats.json
+config.json
+claude-wrapped.html
+export/
+__pycache__/

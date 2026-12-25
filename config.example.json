@@ -1,0 +1,10 @@
+{
+ "name": "Ada",
+ "personality": ["The Night", "Owl"],
+ "projects": {"Backend": ["code/api"], "Website": ["code/web"]},
+ "files": {"Home page": "web/index.tsx"},
+ "git_emails": ["ada@example.com"],
+ "git_personality": "The Midday Shipper",
+ "commit_quotes": ["done", "commit"],
+ "git_projects": {"Website": ["ada/web"]}
+}
