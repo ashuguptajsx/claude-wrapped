@@ -13,6 +13,7 @@ Then open `claude-wrapped.html`. Slides are also saved as images in `export/`.
 - `collect_git.py` counts your commits in the repos on this laptop (read-only) and saves `git_stats.json`. `git_emails` in `config.json` decides which commits are yours.
 - `app.js` and `activity.js` draw the Claude slides and `personal.js` the git ones, one function each.
 - `sound.js` makes the music and slide sounds in code. Press M or the button to mute.
+- `public/index.html` is the published page. If that folder exists, `update.sh` refreshes it.
 - `stats.json` and `git_stats.json` contain folder paths and repo names, so don't share them. The HTML and images don't.
 
 Only chats still on this machine are counted, so claude.ai and other computers are missing.
